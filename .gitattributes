@@ -1,0 +1,17 @@
+# Set the default behavior.
+* text=auto
+
+# Declare files that will always have CRLF line endings on checkout.
+*.cpp text  eol=crlf
+*.hpp text eol=crlf
+*.c text eol=crlf
+*.h text eol=crlf
+*.cmake text eol=crlf
+*.txt text eol=crlf
+*.s text eol=crlf
+*.S text eol=crlf
+*.icf text eol=crlf
+
+# Denote all files that are truly binary and should not be modified.
+*.png binary
+*.jpg binary
